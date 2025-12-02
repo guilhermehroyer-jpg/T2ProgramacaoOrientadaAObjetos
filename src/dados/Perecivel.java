@@ -14,4 +14,10 @@ public class Perecivel extends Doacao {
 		return null;
 	}
 
+    public Perecivel(String descricao, double valor, int quantidade, Doador doador, int validade, TipoPerecivel tipoPerecivel) {
+        super(descricao, valor, quantidade, doador);
+        this.validade = validade;
+        this.tipoPerecivel = tipoPerecivel;
+    }
+
 }

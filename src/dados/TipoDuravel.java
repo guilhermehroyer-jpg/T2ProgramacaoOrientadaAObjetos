@@ -2,13 +2,13 @@ package dados;
 
 public enum TipoDuravel {
 
-	ROUPA("ROUPA"),
+	ROUPA(),
 
-	BRINQUEDO("BRINQUEDO"),
+	BRINQUEDO(),
 
-	ELETRODOMESTICO("ELETRODOMESTICO"),
+	ELETRODOMESTICO(),
 
-	MOVEL("MOVEL");
+	MOVEL();
 
 	private String nome;
 

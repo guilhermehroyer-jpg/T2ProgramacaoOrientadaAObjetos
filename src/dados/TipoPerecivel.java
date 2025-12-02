@@ -2,9 +2,9 @@ package dados;
 
 public enum TipoPerecivel {
 
-	ALIMENTO("ALIMENTO"),
+	ALIMENTO(),
 
-	MEDICAMENTO("MEDICAMENTO");
+	MEDICAMENTO();
 
 	private String nome;
 
